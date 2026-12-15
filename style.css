@@ -232,3 +232,54 @@ footer {
         height: 220px;
     }
 }
+
+/* ANIME WORLD PREMIUM DESIGN */
+
+.anime-card {
+    background: #151515;
+    border: 1px solid #333;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.anime-card:hover {
+    transform: translateY(-7px);
+    border-color: #e50914;
+    box-shadow: 0 10px 25px #e5091433;
+}
+
+.poster {
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+.poster span {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px 8px black;
+}
+
+.poster-one {
+    background: linear-gradient(145deg, #85000d, #160000);
+}
+
+.poster-two {
+    background: linear-gradient(145deg, #a33b00, #160000);
+}
+
+.poster-three {
+    background: linear-gradient(145deg, #b35c00, #210000);
+}
+
+.anime-card h3,
+.anime-card p {
+    margin: 12px;
+}
