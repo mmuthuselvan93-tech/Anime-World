@@ -199,6 +199,30 @@ footer {
         min-height: 350px;
         padding: 65px 7%;
     }
+    
+/* ANIME SEARCH */
+
+#searchInput {
+    width: 100%;
+    max-width: 450px;
+    padding: 15px;
+    margin-bottom: 30px;
+    background: #171717;
+    color: white;
+    border: 1px solid #e50914;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+#searchInput:focus {
+    box-shadow: 0 0 12px #e5091455;
+}
+
+#searchInput::placeholder {
+    color: #999;
+}
+    
 
     .anime-grid {
         grid-template-columns: 1fr;
