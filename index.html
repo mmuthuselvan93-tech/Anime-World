@@ -35,7 +35,57 @@
     >
             <h2>Trending Anime</h2>
 
-            <div class="anime
+            
+<section id="trending" class="anime-section">
+
+    <h2>Trending Anime</h2>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search your favourite anime..."
+        aria-label="Search anime"
+    >
+
+    <div class="category-buttons">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="action">Action</button>
+        <button class="category-btn" data-category="adventure">Adventure</button>
+        <button class="category-btn" data-category="fantasy">Fantasy</button>
+    </div>
+
+    <div class="anime-grid">
+
+        <article class="anime-card" data-category="action adventure">
+            <div class="poster poster-one">
+                <span>ATTACK ON TITAN</span>
+            </div>
+            <h3>Attack on Titan</h3>
+            <p>Action • Adventure</p>
+        </article>
+
+        <article class="anime-card" data-category="adventure fantasy">
+            <div class="poster poster-two">
+                <span>ONE PIECE</span>
+            </div>
+            <h3>One Piece</h3>
+            <p>Adventure • Fantasy</p>
+        </article>
+
+        <article class="anime-card" data-category="action">
+            <div class="poster poster-three">
+                <span>NARUTO</span>
+            </div>
+            <h3>Naruto</h3>
+            <p>Action • Ninja</p>
+        </article>
+
+    </div>
+
+    <p id="noResults" hidden>No anime found!</p>
+
+</section>
+        
       
 <div class="anime-grid">
 
